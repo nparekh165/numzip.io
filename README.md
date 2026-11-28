@@ -1,6 +1,6 @@
 # NumZip Privacy Policy
 
-**Effective date:** 27 November 2026 · **Developer:** NumZip Team · **App:** NumZip (Android) · **Package:** com.numzip.puzzle
+**Effective date:** 28 November 2026 · **Developer:** NumZip Team · **App:** NumZip (Android) · **Package:** com.numzip.puzzle
 
 This Privacy Policy explains how NumZip ("the game", "we", "us"), developed by the NumZip Team, handles information when you play the game on Android. By playing, you agree to this policy.
 
@@ -26,7 +26,7 @@ To show, limit and measure ads, Google may collect and use information such as y
 
 ## 4. In-app purchases
 
-NumZip has no in-app purchases. Shells, hats, trails, friends and decorations are earned by playing (or by watching an optional rewarded ad) and cost no real money.
+NumZip offers optional in-app purchases (Remove Ads, a Starter Pack and shell packs). Payments are processed by Google Play; we never receive your card or payment details. Google Play tells the game only which item was bought and a purchase token, so the game can deliver the item and restore it later (for example Remove Ads on a new phone). Shells, hats, trails, friends and decorations can also be earned for free by playing or by watching an optional rewarded ad.
 
 ## 5. Sharing and friend challenges
 
@@ -34,7 +34,7 @@ When you tap **Share** or **Challenge a friend**, the game prepares a short mess
 
 ## 6. Permissions
 
-- **Internet** and **Network state**: to load ads and to show Google's consent form.
+- **Internet** and **Network state**: to load ads, show Google's consent form, process purchases with Google Play and check for game updates.
 - **Vibrate**: for haptic feedback during play (can be turned off in Settings).
 - **Advertising ID**: added by the Google Mobile Ads SDK and used as described above.
 
