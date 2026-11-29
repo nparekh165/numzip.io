@@ -1,12 +1,12 @@
 # NumZip Privacy Policy
 
-**Effective date:** 28 November 2026 · **Developer:** NumZip Team · **App:** NumZip (Android) · **Package:** com.numzip.puzzle
+**Effective date:** 29 November 2026 · **Developer:** NumZip Team · **App:** NumZip (Android) · **Package:** com.numzip.puzzle
 
 This Privacy Policy explains how NumZip ("the game", "we", "us"), developed by the NumZip Team, handles information when you play the game on Android. By playing, you agree to this policy.
 
 ## 1. Information we collect
 
-We do not ask you to create an account and we do not collect your name, email address, phone number, contacts, photos, location or any other personal information inside the game. NumZip has no login and runs no servers of its own.
+We do not ask you to create an account and we do not collect your name, email address, phone number, contacts, photos, location or any other personal information inside the game. NumZip has no account of its own and runs no servers of its own. Signing in with Google Play Games is optional (see section 5a).
 
 ## 2. Game progress stored on your device
 
@@ -32,9 +32,13 @@ NumZip offers optional in-app purchases (Remove Ads, a Starter Pack and shell pa
 
 When you tap **Share** or **Challenge a friend**, the game prepares a short message (and, for Share, a picture of your result) and opens Android's share sheet so you can pick an app such as WhatsApp. Nothing is sent unless you choose to send it. A challenge code (for example `M3-42`) contains only the level and your time, never anything about you.
 
+## 5a. Google Play Games (optional)
+
+If you sign in with Google Play Games, Google provides the game with your Play Games gamer name, avatar and player ID. Your scores (Adventure stars, Cat Chase best, Daily Challenge time and total score) are sent to Google Play Games leaderboards, where other players can see your gamer name and score. If you allow it, the game can see your Play Games friends list (gamer names only, never emails) to show friends leaderboards. This data is handled by Google under its privacy policy; we do not store it on servers of our own. You can stop sharing your friends list, or delete your Play Games data, in the Google Play Games settings.
+
 ## 6. Permissions
 
-- **Internet** and **Network state**: to load ads, show Google's consent form, process purchases with Google Play and check for game updates.
+- **Internet** and **Network state**: to load ads, show Google's consent form, process purchases with Google Play and check for game updates, and connect to Google Play Games.
 - **Vibrate**: for haptic feedback during play (can be turned off in Settings).
 - **Advertising ID**: added by the Google Mobile Ads SDK and used as described above.
 
