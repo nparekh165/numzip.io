@@ -6,7 +6,7 @@ This Privacy Policy explains how NumZip ("the game", "we", "us"), developed by t
 
 ## 1. Information we collect
 
-We do not ask you to create an account and we do not collect your name, email address, phone number, contacts, photos, location or any other personal information inside the game. NumZip has no account of its own and runs no servers of its own. Signing in with Google Play Games is optional (see section 5a).
+We do not ask you to create an account and we do not collect your name, email address, phone number, contacts, photos, location or any other personal information inside the game. NumZip has no account of its own and runs no servers of its own. Signing in with Google Play Games is optional (see section 5a). The game sends anonymous usage statistics to Google Firebase Analytics (see section 5b).
 
 ## 2. Game progress stored on your device
 
@@ -38,10 +38,16 @@ If you sign in with Google Play Games, Google provides the game with your Play G
 
 **Cloud save.** When you are signed in to Google Play Games, the game stores a copy of your game progress (the same data listed in section 2) in Google Play Games "Saved games", linked to your Play Games account. It is used only to restore your progress after a reinstall or on a new device; if both the device and your account have progress, the game asks which one to keep. The cloud save is stored and protected by Google under its privacy policy; we have no servers of our own and cannot read it. If you are not signed in, nothing is saved to the cloud. You can delete it by deleting your Play Games data for NumZip in the Google Play Games app or settings.
 
+## 5b. Usage statistics (Google Firebase Analytics)
+
+To learn which levels are too hard and which features players use, NumZip sends game events to Google Firebase Analytics: for example "level started", "level finished" (with time, stars, hints and undos), "level left unfinished", "hint used", "daily gift collected" and "daily reminder turned on". Firebase also collects standard device and app information (such as device model, Android version, app version, country and an app-instance ID) and how long the app is used. These events contain no name, email or other personal details, and we use them only in aggregate to improve the game. The data is processed by Google under its privacy policy (<https://policies.google.com/privacy>); see also <https://firebase.google.com/support/privacy>. Analytics data is kept for up to 14 months.
+
 ## 6. Permissions
 
 - **Internet** and **Network state**: to load ads, show Google's consent form, process purchases with Google Play and check for game updates, and connect to Google Play Games.
 - **Vibrate**: for haptic feedback during play (can be turned off in Settings).
+- **Notifications**: only if you turn on **Settings > Daily reminder** (off by default). The game then shows one reminder a day when the new Daily Challenge is ready, and skips it if you already played. You can turn it off in the game or in Android settings.
+- **Run at startup** (receive boot completed): only so the daily reminder you turned on keeps working after your phone restarts. Nothing else runs.
 - **Advertising ID**: added by the Google Mobile Ads SDK and used as described above.
 
 NumZip does not ask for your location, camera, microphone, contacts or files.
