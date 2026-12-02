@@ -1,6 +1,6 @@
 # NumZip Privacy Policy
 
-**Effective date:** 29 November 2026 · **Developer:** NumZip Team · **App:** NumZip (Android) · **Package:** com.numzip.puzzle
+**Effective date:** 2 December 2026 · **Developer:** NumZip Team · **App:** NumZip (Android) · **Package:** com.numzip.puzzle
 
 This Privacy Policy explains how NumZip ("the game", "we", "us"), developed by the NumZip Team, handles information when you play the game on Android. By playing, you agree to this policy.
 
@@ -10,7 +10,7 @@ We do not ask you to create an account and we do not collect your name, email ad
 
 ## 2. Game progress stored on your device
 
-Your progress (levels, stars, shells, adventure map, daily challenge streak, Cat Chase records, stickers, aquarium decorations, wardrobe items, friends and settings) is saved only on your device, together with a few automatic backup copies in the game's private storage. We cannot see it. Android may also back up this data to your own Google account (Android Backup) so it can be restored if you reinstall the game; this backup is controlled by Google and by your device settings.
+Your progress (levels, stars, shells, adventure map, daily challenge streak, Cat Chase records, stickers, aquarium decorations, wardrobe items, friends and settings) is saved on your device, together with a few automatic backup copies in the game's private storage. If you are signed in to Google Play Games, a copy is also kept in your Google account as a cloud save (see section 5a). We cannot see it. Android may also back up this data to your own Google account (Android Backup) so it can be restored if you reinstall the game; this backup is controlled by Google and by your device settings.
 
 If you use **Settings > Export backup file**, the game creates a file with your progress and lets you choose where to save or send it using Android's share sheet. That file only goes where you send it.
 
@@ -36,6 +36,8 @@ When you tap **Share** or **Challenge a friend**, the game prepares a short mess
 
 If you sign in with Google Play Games, Google provides the game with your Play Games gamer name, avatar and player ID. Your scores (Adventure stars, Cat Chase best, Daily Challenge time and total score) are sent to Google Play Games leaderboards, where other players can see your gamer name and score. If you allow it, the game can see your Play Games friends list (gamer names only, never emails) to show friends leaderboards. This data is handled by Google under its privacy policy; we do not store it on servers of our own. You can stop sharing your friends list, or delete your Play Games data, in the Google Play Games settings.
 
+**Cloud save.** When you are signed in to Google Play Games, the game stores a copy of your game progress (the same data listed in section 2) in Google Play Games "Saved games", linked to your Play Games account. It is used only to restore your progress after a reinstall or on a new device; if both the device and your account have progress, the game asks which one to keep. The cloud save is stored and protected by Google under its privacy policy; we have no servers of our own and cannot read it. If you are not signed in, nothing is saved to the cloud. You can delete it by deleting your Play Games data for NumZip in the Google Play Games app or settings.
+
 ## 6. Permissions
 
 - **Internet** and **Network state**: to load ads, show Google's consent form, process purchases with Google Play and check for game updates, and connect to Google Play Games.
@@ -54,7 +56,7 @@ NumZip is not directed at children under 13. We do not knowingly collect persona
 
 ## 9. Data retention and deletion
 
-Your game progress stays on your device until you uninstall the game or clear its data (Settings > Apps > NumZip > Storage > Clear data). Android Backup copies can be deleted in your Google account's backup settings. Support emails are kept only as long as needed to help you; ask us to delete them at any time.
+Your game progress stays on your device until you uninstall the game or clear its data (Settings > Apps > NumZip > Storage > Clear data). Android Backup copies can be deleted in your Google account's backup settings, and the Play Games cloud save by deleting your Play Games data for NumZip. Support emails are kept only as long as needed to help you; ask us to delete them at any time.
 
 ## 10. Security
 
